@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: kernel-tuner
-  version: "1.6.0"
+  version: "1.6.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/kernel_tuner/kernel_tuner-${{ version }}.tar.gz
-  sha256: 65ef8ebec4e240eeb96f8f7a3f14d20953c72d7a7041afc388485a794cb8fe3c
+  sha256: 53630f2953ce1aec3ea590c5bd61b192c90d085122067a07d98bca459f90741e
 
 build:
   number: 0
